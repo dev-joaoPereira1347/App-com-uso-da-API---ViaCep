@@ -1,0 +1,27 @@
+ion-content {
+    --background: black;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: center; /* centro horizontal */
+    align-items: center;     /* centro vertical */
+    height: 100%;
+    text-align: center;
+    /* --padding-top: 0;
+    --padding-bottom: 0; */
+}
+
+#resultado {
+    text-align: center;
+    color: white;
+}
+
+.input-black {
+    --background: #000;
+    --color: #fff;
+    --padding-start: 10px;
+    border-radius: 8px;
+}
+
